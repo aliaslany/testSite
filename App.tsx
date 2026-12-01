@@ -33,7 +33,7 @@ export default function App() {
         {/* Header / Profile */}
         <motion.header variants={fadeInUp} className="bg-white rounded-2xl shadow-sm border border-slate-100 p-8 text-center sm:text-right flex flex-col sm:flex-row items-center sm:items-start gap-6">
           <div className="w-32 h-32 rounded-full bg-slate-200 flex-shrink-0 overflow-hidden border-4 border-white shadow-md">
-            <img src={`https://api.dicebear.com/7.x/avataaars/svg?seed=${resumeData.name}&backgroundColor=e2e8f0`} alt="Profile" className="w-full h-full object-cover" />
+            <img src={`https://api.dicebear.com/7.x/avataaars/svg?seed=${resumeData.name}&backgroundColor=e2e8f0`} alt={resumeData.name} className="w-full h-full object-cover" />
           </div>
           <div className="flex-1">
             <h1 className="text-3xl font-bold text-slate-900">{resumeData.name}</h1>
@@ -42,19 +42,19 @@ export default function App() {
             <div className="mt-4 flex flex-wrap justify-center sm:justify-start gap-4 text-sm text-slate-600">
               {resumeData.email && (
                 <a href={`mailto:${resumeData.email}`} className="flex items-center gap-1.5 hover:text-blue-600 transition-colors">
-                  <Mail className="w-4 h-4" />
+                  <Mail className="w-4 h-4" aria-hidden="true" />
                   {resumeData.email}
                 </a>
               )}
               {resumeData.phone && (
                 <span className="flex items-center gap-1.5">
-                  <Phone className="w-4 h-4" />
+                  <Phone className="w-4 h-4" aria-hidden="true" />
                   <span dir="ltr">{resumeData.phone}</span>
                 </span>
               )}
               {resumeData.location && (
                 <span className="flex items-center gap-1.5">
-                  <MapPin className="w-4 h-4" />
+                  <MapPin className="w-4 h-4" aria-hidden="true" />
                   {resumeData.location}
                 </span>
               )}
@@ -93,7 +93,7 @@ export default function App() {
         <motion.section variants={fadeInUp} className="bg-white rounded-2xl shadow-sm border border-slate-100 p-8">
           <div className="flex items-center gap-3 mb-4">
             <div className="p-2 bg-blue-50 rounded-lg text-blue-600">
-              <User className="w-6 h-6" />
+              <User className="w-6 h-6" aria-hidden="true" />
             </div>
             <h2 className="text-xl font-bold text-slate-900">درباره من</h2>
           </div>
@@ -104,7 +104,7 @@ export default function App() {
         <motion.section variants={fadeInUp} className="bg-white rounded-2xl shadow-sm border border-slate-100 p-8">
           <div className="flex items-center gap-3 mb-6">
             <div className="p-2 bg-blue-50 rounded-lg text-blue-600">
-              <Briefcase className="w-6 h-6" />
+              <Briefcase className="w-6 h-6" aria-hidden="true" />
             </div>
             <h2 className="text-xl font-bold text-slate-900">سوابق کاری</h2>
           </div>
@@ -127,7 +127,7 @@ export default function App() {
         <motion.section variants={fadeInUp} className="bg-white rounded-2xl shadow-sm border border-slate-100 p-8">
           <div className="flex items-center gap-3 mb-6">
             <div className="p-2 bg-blue-50 rounded-lg text-blue-600">
-              <GraduationCap className="w-6 h-6" />
+              <GraduationCap className="w-6 h-6" aria-hidden="true" />
             </div>
             <h2 className="text-xl font-bold text-slate-900">تحصیلات</h2>
           </div>
@@ -148,7 +148,7 @@ export default function App() {
         <motion.section variants={fadeInUp} className="bg-white rounded-2xl shadow-sm border border-slate-100 p-8">
           <div className="flex items-center gap-3 mb-6">
             <div className="p-2 bg-blue-50 rounded-lg text-blue-600">
-              <Wrench className="w-6 h-6" />
+              <Wrench className="w-6 h-6" aria-hidden="true" />
             </div>
             <h2 className="text-xl font-bold text-slate-900">مهارت‌ها</h2>
           </div>
